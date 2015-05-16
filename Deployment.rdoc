@@ -1,0 +1,24 @@
+== Requirements
+
+* An ActiveRecord compatible database system (officially tested on PostgreSQL)
+* Ruby 2.2.2 or later
+* Rails 4.2.1 or later
+* Bundler
+
+== Deployment configuration
+
+If you are setting the production environment, you need to:
+
+* Make sure that environment variable SECRET_KEY_BASE is set up and available for the running application
+* Create an ActiveRecord database configuration in config/database.yml (not available in the repository for security reasons)
+
+For development environment you need only the database part ensured.
+
+== Deployment
+
+Standard Rails application deployment is recommended:
+
+* bundle install
+* rake db:create
+* rake db:migrate
+* rake assets:precompile
