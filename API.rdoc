@@ -22,4 +22,22 @@ RLQTH has a JSON API that lets you integrate querying for locator to your applic
 
 == Locator from IP address
 
+* Endpoint: /api/ip
+* HTTP Method: POST
+* Input parameters:
+
+    ip - the IP address to query for locator with. It is a string passed to FreeGeoIp service.
+
+* Output:
+
+    {  
+        "ip_location": {  
+            "id": <object' s ID in database>,  
+            "ip": <initial IP address string>,  
+            "latitude": <decimal latitude>,  
+            "longitude": <decimal longitude>,  
+            "locator": <computed Maidenhead (QTH) locator, as string>  
+        }  
+    }
+
 == Locator from latitude and longitude
