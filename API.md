@@ -6,7 +6,7 @@ RLQTH has a JSON API that lets you integrate querying for locator to your applic
 * HTTP Method: POST
 * Input parameters:
 
-    address - the address to query for locator with. It is a string passed to OpenStreetMap' s Nominatim service and has a format common to map queries.
+    `address - the address to query for locator with. It is a string passed to OpenStreetMap' s Nominatim service and has a format common to map queries.`
 
 * Output:
 
