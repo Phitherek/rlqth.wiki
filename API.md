@@ -10,15 +10,15 @@ RLQTH has a JSON API that lets you integrate querying for locator to your applic
 
 * Output:
 
-   `{
-        "address_location": {
-            "id": <object' s ID in database>,
-            "address": <initial address string>,
-            "latitude": <decimal latitude>,
-            "longitude": <decimal longitude>,
-            "locator": <computed Maidenhead (QTH) locator, as string>
-        }
-    }`
+   {  
+        "address_location": {  
+            "id": <object' s ID in database>,  
+            "address": <initial address string>,  
+            "latitude": <decimal latitude>,  
+            "longitude": <decimal longitude>,  
+            "locator": <computed Maidenhead (QTH) locator, as string>  
+        }  
+    }
 
 ## Locator from IP address
 
