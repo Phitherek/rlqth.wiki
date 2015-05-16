@@ -41,3 +41,21 @@ RLQTH has a JSON API that lets you integrate querying for locator to your applic
     }
 
 == Locator from latitude and longitude
+
+* Endpoint: /api/pure
+* HTTP Method: POST
+* Input parameters:
+
+    latitude - the decimal latitude
+    longitude - the decimal longitude
+
+* Output:
+
+    {  
+        "pure_location": {  
+            "id": <object' s ID in database>,  
+            "latitude": <initial decimal latitude>,  
+            "longitude": <initial decimal longitude>,  
+            "locator": <computed Maidenhead (QTH) locator, as string>  
+        }  
+    }
