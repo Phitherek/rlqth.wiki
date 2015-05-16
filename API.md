@@ -1,6 +1,6 @@
 RLQTH has a JSON API that lets you integrate querying for locator to your applications. Below is the documentation of available API endpoints and their input/output specifications.
 
-h2. Locator from address
+## Locator from address
 
 * Endpoint: /api/address
 * HTTP Method: POST
@@ -20,6 +20,6 @@ h2. Locator from address
         }
     }`
 
-h2. Locator from IP address
+## Locator from IP address
 
-h2. Locator from latitude and longitude
+## Locator from latitude and longitude
