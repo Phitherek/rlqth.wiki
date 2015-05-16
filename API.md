@@ -10,15 +10,15 @@ h2. Locator from address
 
 * Output:
 
-    {
-        "address_location": {
-            "id": <object' s ID in database>,
-            "address": <initial address string>,
-            "latitude": <decimal latitude>,
-            "longitude": <decimal longitude>,
-            "locator": <computed Maidenhead (QTH) locator, as string>
-        }
-    }
+   ` {`
+        `"address_location": {`
+            `"id": <object' s ID in database>,`
+            `"address": <initial address string>,`
+            `"latitude": <decimal latitude>,`
+            `"longitude": <decimal longitude>,`
+            `"locator": <computed Maidenhead (QTH) locator, as string>`
+        `}`
+    `}`
 
 h2. Locator from IP address
 
