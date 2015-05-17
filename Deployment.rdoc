@@ -22,3 +22,5 @@ Standard Rails application deployment is recommended:
 * rake db:create
 * rake db:migrate
 * rake assets:precompile
+
+Do not precompile the assets for development.
