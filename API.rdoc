@@ -59,3 +59,15 @@ RLQTH has a JSON API that lets you integrate querying for locator to your applic
             "locator": <computed Maidenhead (QTH) locator, as string>  
         }  
     }
+
+== Error handling
+
+Every API action can also respond with an error formatted like below:
+
+    {
+        "error": <error_code>
+    }
+
+Possible error codes:
+
+* empty_coordinates - it means that the query was resolved to a location with empty coordinates and the locator can not be calculated, most probably due to malformed request.
